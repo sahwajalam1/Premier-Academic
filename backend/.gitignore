@@ -1,0 +1,28 @@
+# ===============================
+# AI MODEL FILES (NEVER COMMIT)
+# ===============================
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.onnx
+
+# Models directory
+models/
+
+# ===============================
+# Large academic files
+# ===============================
+*.pdf
+*.pptx
+*.docx
+*.zip
+*.mp4
+
+# ===============================
+# System / Editor files
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
